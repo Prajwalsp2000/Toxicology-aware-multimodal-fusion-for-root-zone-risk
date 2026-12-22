@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Toxicology-aware multimodal data fusion for root-zone risk interpretation: case-study code"
+type: software
+license: MIT
+version: 1.0.0
+date-released: 2026-12-21
+authors:
+  - family-names: "S P"
+    given-names: "Prajwal"
+    affiliation: "Department of Computer Science and Engineering, Dayananda Sagar University, Bangalore, India"
+    orcid: "https://orcid.org/0009-0009-1012-1440"
+  - family-names: "T R"
+    given-names: "Goutham"
+    affiliation: "Department of Computer Science and Engineering, Dayananda Sagar University, Bangalore, India"
+    orcid: "https://orcid.org/0009-0000-5224-0485"
+  - family-names: "Banakar"
+    given-names: "Bhagyalaxmi S"
+    affiliation: "Department of Computer Science and Engineering (Data Science), Dayananda Sagar University, Bangalore, India"
+    orcid: "https://orcid.org/0009-0008-9617-7906"
+keywords:
+  - soil contamination
+  - multimodal data fusion
+  - conformal prediction
+  - rhizosphere
+  - Agriculture 5.0
